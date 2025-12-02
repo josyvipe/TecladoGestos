@@ -228,3 +228,4 @@ while cap.isOpened():
 # Limpieza al cerrar la cámara
 cap.release()
 cv2.destroyAllWindows()
+s
